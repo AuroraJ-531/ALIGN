@@ -1,0 +1,4 @@
+split,n_programs,n_gt1_group,pct_gt1_group,max_groups
+TRAIN-1162,1162,0,0.0,1
+Dev-323,323,0,0.0,1
+TEST-200,200,0,0.0,1

@@ -1,0 +1,46 @@
+name: ReqAlign-Full-V2
+locked_from_split: validation
+selection_metric: mean validation Macro-F1; std, parameters, depth, candidate name
+  as tie-breakers
+candidate: full_gated_l1_a0.25_t0.8
+relation_variant: v2_ast_sequence_semantic
+relation_set:
+- parser-backed AST parent/reverse
+- parser-scope statement sequence/reverse
+- filtered LLM-candidate requirement-statement semantic/reverse
+fusion: gated
+graph_depth: 1
+hidden_dimension: 64
+alpha: 0.25
+tau: 0.8
+learning_rate: 0.001
+epochs: 15
+patience: 4
+batch_size: 8
+tuning_seeds:
+- 13
+- 42
+- 77
+test_seeds:
+- 101
+- 202
+- 303
+validation_macro_f1_mean: 0.5992020991918903
+validation_macro_f1_std: 0.0007737340427972737
+validation_mcc: 0.21720035767543386
+validation_auroc: 0.6102262234533703
+llm_relation_score_mapping:
+  supports: 1.0
+  contradicts: 1.0
+  relevant: 0.75
+  uncertain: 0.25
+embedding_score: cosine similarity of the existing train-fitted TF-IDF/SVD graph text
+  representation, clamped to [0,1]
+manifest: .\experiment_outputs\real500_family_hgt_v1\family_manifests_v3_typed\deepseek-chat.csv
+manifest_sha256: 5f9131a1cde655f22cc6d5fc3efa9ec34d59d34988c1b2d3bad1ddd310fd23d2
+validation_screening: .\results\relation_v2\validation_screening.csv
+validation_screening_sha256: a9b6388caa3026546efe320968aa0454286a3ea3621413fb1d0b7e76782f73d1
+test_results_used_for_selection: false
+java_parser_enabled: false
+java_parser_status: explicitly disabled in this lock because no real Java parser was
+  available during validation; no heuristic Java AST/sequence edges are generated

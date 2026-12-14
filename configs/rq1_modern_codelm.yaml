@@ -1,0 +1,22 @@
+manifest: experiment_outputs/real500_family_hgt_v1/family_manifests_v3_typed/deepseek-chat.csv
+selection_split: validation
+test_split_used_for_selection: false
+models:
+  codet5plus:
+    model_id: Salesforce/codet5p-220m
+    category: Requirement-aware CLM
+  unixcoder:
+    model_id: microsoft/unixcoder-base
+    category: Requirement-aware CLM
+    input_mode: <encoder-only>
+conditions:
+  - requirement_code
+  - code_only
+max_length: 512
+pooling: attention-mask-aware mean pooling
+head: class-balanced logistic regression
+c_values: [0.01, 0.1, 1.0, 10.0]
+seed: 101
+run_policy: deterministic frozen encoder and deterministic validation-selected linear head; one estimate
+labels: [bug, no_bug]
+forbidden_inputs: [patch, fixed sibling identity, hidden tests, gold fault line, test label as feature]

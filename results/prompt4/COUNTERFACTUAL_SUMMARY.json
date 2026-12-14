@@ -1,0 +1,28 @@
+[
+  {
+    "model": "ALIGN k_T=1",
+    "n_families": 20,
+    "changed_count": 6,
+    "score_changed_count": 20,
+    "correct_direction_count": 8,
+    "correct_direction_rate": 0.4,
+    "mean_margin": -0.0019983112812042235,
+    "median_margin": -0.002526581287384033,
+    "paraphrase_consistency": 0.6,
+    "changed_definition": "classification changed at 0.50",
+    "paraphrase_pairs": 40
+  },
+  {
+    "model": "ALIGN k_T=3",
+    "n_families": 20,
+    "changed_count": 3,
+    "score_changed_count": 20,
+    "correct_direction_count": 11,
+    "correct_direction_rate": 0.55,
+    "mean_margin": 0.007200877368450165,
+    "median_margin": 0.001472577452659607,
+    "paraphrase_consistency": 0.75,
+    "changed_definition": "classification changed at 0.50",
+    "paraphrase_pairs": 40
+  }
+]

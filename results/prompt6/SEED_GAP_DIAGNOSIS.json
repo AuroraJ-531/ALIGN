@@ -1,0 +1,83 @@
+{
+  "cohort": "Common-262",
+  "locked_t1": {
+    "seed": 20261020,
+    "q0_sha256": "db59806556313ee25d05d3e8f7bb422da9ed703235b7f21080adea3de0325728",
+    "n": 262,
+    "probability_mean": 0.5044953436341905,
+    "probability_sd": 0.022545859345031477,
+    "fraction_within_0_01_of_0_50": 0.3435114503816794,
+    "fraction_within_0_05_of_0_50": 0.9618320610687023,
+    "predicted_violate_rate": 0.5687022900763359,
+    "macro_f1": 0.5357263154811593
+  },
+  "train_only": [
+    {
+      "checkpoint_kind": "train_only_baseline",
+      "seed": 20261020,
+      "model_differences": {},
+      "q0_sha256": "db59806556313ee25d05d3e8f7bb422da9ed703235b7f21080adea3de0325728",
+      "same_q0": true,
+      "same_optimizer_settings": true,
+      "n": 262,
+      "probability_mean": 0.4984700466819176,
+      "probability_sd": 0.020959928050120452,
+      "fraction_within_0_01_of_0_50": 0.32061068702290074,
+      "fraction_within_0_05_of_0_50": 0.9809160305343512,
+      "predicted_violate_rate": 0.45038167938931295,
+      "macro_f1": 0.5257226277372262
+    },
+    {
+      "checkpoint_kind": "train_only_baseline",
+      "seed": 20261021,
+      "model_differences": {},
+      "q0_sha256": "db59806556313ee25d05d3e8f7bb422da9ed703235b7f21080adea3de0325728",
+      "same_q0": true,
+      "same_optimizer_settings": true,
+      "n": 262,
+      "probability_mean": 0.5681588919752517,
+      "probability_sd": 0.05088149234309638,
+      "fraction_within_0_01_of_0_50": 0.07251908396946564,
+      "fraction_within_0_05_of_0_50": 0.3511450381679389,
+      "predicted_violate_rate": 0.9236641221374046,
+      "macro_f1": 0.41155080213903744
+    },
+    {
+      "checkpoint_kind": "train_only_baseline",
+      "seed": 20261022,
+      "model_differences": {},
+      "q0_sha256": "db59806556313ee25d05d3e8f7bb422da9ed703235b7f21080adea3de0325728",
+      "same_q0": true,
+      "same_optimizer_settings": true,
+      "n": 262,
+      "probability_mean": 0.5207215997748879,
+      "probability_sd": 0.017284020727263698,
+      "fraction_within_0_01_of_0_50": 0.1984732824427481,
+      "fraction_within_0_05_of_0_50": 0.9618320610687023,
+      "predicted_violate_rate": 0.8740458015267175,
+      "macro_f1": 0.43452917084445053
+    }
+  ],
+  "train_only_macro_f1_mean": 0.4572675335735714,
+  "train_only_macro_f1_sd": 0.06038688843454855,
+  "graph_and_teacher_cache_exposure": "replayed on identical inputs in SEED_GAP_CACHE_COUNTS.json",
+  "shared_retrieval_and_cache_counts": {
+    "Dev-323": {
+      "semantic_cache_hit": 5362,
+      "retrieval_QWEN_CACHE": 4831,
+      "not_selected_fallback": 18905,
+      "retrieval_BM25": 17893,
+      "retrieval_HYBRID_CACHE": 1685,
+      "selected_cache_miss": 142
+    },
+    "Common-262": {
+      "semantic_cache_hit": 4471,
+      "retrieval_QWEN_CACHE": 3340,
+      "not_selected_fallback": 15405,
+      "retrieval_BM25": 15423,
+      "retrieval_HYBRID_CACHE": 1194,
+      "selected_cache_miss": 81
+    }
+  },
+  "conclusion": "Matching model, optimization settings and Q0 are recorded. The reproduced seed stays near the locked score. The other seeds flag substantially more VIOLATE examples at 0.50. This is evidence of seed-level operating-point drift; exact causal attribution requires a controlled retraining comparison."
+}

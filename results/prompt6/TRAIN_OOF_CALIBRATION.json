@@ -1,0 +1,189 @@
+[
+  {
+    "arm": "full",
+    "seed": 20261020,
+    "slope": 0.0004089229957558644,
+    "intercept": 0.013730367697086908,
+    "calibrated_logit_threshold": 0.013761664905529493,
+    "probability_threshold": 0.5191245908178357,
+    "n_train": 1162,
+    "oof_macro_f1": 0.5055495096919971,
+    "provenance": "family_disjoint_5fold"
+  },
+  {
+    "arm": "full",
+    "seed": 20261021,
+    "slope": 0.05640582092421707,
+    "intercept": 0.008922804067850313,
+    "calibrated_logit_threshold": 0.013668424371441307,
+    "probability_threshold": 0.5210209819802426,
+    "n_train": 1162,
+    "oof_macro_f1": 0.4974167555397559,
+    "provenance": "family_disjoint_5fold"
+  },
+  {
+    "arm": "full",
+    "seed": 20261022,
+    "slope": 0.22158537225798774,
+    "intercept": -0.010279165204045506,
+    "calibrated_logit_threshold": 0.025751833772925285,
+    "probability_threshold": 0.5405620393835779,
+    "n_train": 1162,
+    "oof_macro_f1": 0.5109736338194137,
+    "provenance": "family_disjoint_5fold"
+  },
+  {
+    "arm": "cross",
+    "seed": 20261020,
+    "slope": 0.10518396445659219,
+    "intercept": 0.00785909313808685,
+    "calibrated_logit_threshold": 0.009887287776193465,
+    "probability_threshold": 0.5048204396200673,
+    "n_train": 1162,
+    "oof_macro_f1": 0.5120762051723371,
+    "provenance": "family_disjoint_5fold"
+  },
+  {
+    "arm": "cross",
+    "seed": 20261021,
+    "slope": 0.17654842369723334,
+    "intercept": -0.009339030591186008,
+    "calibrated_logit_threshold": -0.00041900922975103214,
+    "probability_threshold": 0.5126284394509298,
+    "n_train": 1162,
+    "oof_macro_f1": 0.5103215722532355,
+    "provenance": "family_disjoint_5fold"
+  },
+  {
+    "arm": "cross",
+    "seed": 20261022,
+    "slope": 0.16811897531340986,
+    "intercept": -0.008151112416667355,
+    "calibrated_logit_threshold": 0.008976871173641997,
+    "probability_threshold": 0.5254480254827141,
+    "n_train": 1162,
+    "oof_macro_f1": 0.526318910185144,
+    "provenance": "family_disjoint_5fold"
+  },
+  {
+    "arm": "TFIDF",
+    "seed": 20261020,
+    "slope": 0.37647651994488246,
+    "intercept": 0.009940453080463157,
+    "calibrated_logit_threshold": 0.00928396109764603,
+    "probability_threshold": 0.4995640552719197,
+    "n_train": 1162,
+    "oof_macro_f1": 0.5095246043314899,
+    "provenance": "family_disjoint_5fold"
+  },
+  {
+    "arm": "CodeBERT",
+    "seed": 20261020,
+    "slope": 0.055197980752171284,
+    "intercept": 0.013396106313983712,
+    "calibrated_logit_threshold": 0.013751245235876286,
+    "probability_threshold": 0.501608472320774,
+    "n_train": 1162,
+    "oof_macro_f1": 0.5189239671490329,
+    "provenance": "family_disjoint_5fold"
+  },
+  {
+    "arm": "CodeT5plus",
+    "seed": 20261020,
+    "slope": 0.10150937070006776,
+    "intercept": 0.012176737647063436,
+    "calibrated_logit_threshold": 0.011040680922178695,
+    "probability_threshold": 0.49720211823959565,
+    "n_train": 1162,
+    "oof_macro_f1": 0.5195777375467537,
+    "provenance": "family_disjoint_5fold"
+  },
+  {
+    "arm": "Qwen7B",
+    "seed": 20261020,
+    "slope": 0.018915098574547654,
+    "intercept": 0.009848100788446649,
+    "calibrated_logit_threshold": -0.02273329474615971,
+    "probability_threshold": 0.15154848832109577,
+    "n_train": 1162,
+    "oof_macro_f1": 0.5275951601543962,
+    "provenance": "family_disjoint_5fold"
+  },
+  {
+    "arm": "HANTRACER_ADAPTED",
+    "seed": 20261020,
+    "slope": 0.08254804305462317,
+    "intercept": 0.007943312284542,
+    "calibrated_logit_threshold": 0.013330601192992344,
+    "probability_threshold": 0.5163098281906714,
+    "n_train": 1162,
+    "oof_macro_f1": 0.5044202759343994,
+    "provenance": "family_disjoint_5fold"
+  },
+  {
+    "arm": "HANTRACER_ADAPTED",
+    "seed": 20261021,
+    "slope": 0.09430822261182097,
+    "intercept": 0.0070049145806406156,
+    "calibrated_logit_threshold": 0.012909379581293737,
+    "probability_threshold": 0.5156469311687164,
+    "n_train": 1162,
+    "oof_macro_f1": 0.5042309606769537,
+    "provenance": "family_disjoint_5fold"
+  },
+  {
+    "arm": "HANTRACER_ADAPTED",
+    "seed": 20261022,
+    "slope": 0.2258945234265742,
+    "intercept": -0.0008640238386266327,
+    "calibrated_logit_threshold": 0.008209824857792099,
+    "probability_threshold": 0.5100407799771833,
+    "n_train": 1162,
+    "oof_macro_f1": 0.503922856460473,
+    "provenance": "family_disjoint_5fold"
+  },
+  {
+    "arm": "HGNNLINK_ADAPTED",
+    "seed": 20261020,
+    "slope": 0.17511179066952715,
+    "intercept": -0.015537993761786443,
+    "calibrated_logit_threshold": 0.017922133052523433,
+    "probability_threshold": 0.5476248510195448,
+    "n_train": 1162,
+    "oof_macro_f1": 0.5080057570833969,
+    "provenance": "family_disjoint_5fold"
+  },
+  {
+    "arm": "HGNNLINK_ADAPTED",
+    "seed": 20261021,
+    "slope": 0.21316183370005606,
+    "intercept": -0.04558637860562587,
+    "calibrated_logit_threshold": 0.014367877387848858,
+    "probability_threshold": 0.569855515035856,
+    "n_train": 1162,
+    "oof_macro_f1": 0.5169503855667104,
+    "provenance": "family_disjoint_5fold"
+  },
+  {
+    "arm": "HGNNLINK_ADAPTED",
+    "seed": 20261022,
+    "slope": 0.09960720826884965,
+    "intercept": -0.0015041775934588938,
+    "calibrated_logit_threshold": 0.019273296753864154,
+    "probability_threshold": 0.5519602517629721,
+    "n_train": 1162,
+    "oof_macro_f1": 0.5169068736141906,
+    "provenance": "family_disjoint_5fold"
+  },
+  {
+    "arm": "LiSSA",
+    "seed": 20261020,
+    "slope": 0.01508062106972037,
+    "intercept": 0.08043785123242772,
+    "calibrated_logit_threshold": 0.0473023399765437,
+    "probability_threshold": 0.10000000000000002,
+    "n_train": 1162,
+    "oof_macro_f1": 0.5356588782849889,
+    "provenance": "deterministic_zero_shot_train_out_of_fit"
+  }
+]

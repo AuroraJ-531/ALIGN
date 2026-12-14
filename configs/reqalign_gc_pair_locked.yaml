@@ -1,0 +1,286 @@
+name: ReqAlign-GC-Pair
+locked_from_split: validation
+backbone: ReqAlign-GC-V3-RGCN-Lite
+graph_depth: 1
+hidden_dimension: 32
+rgcn_bases: 4
+gate_initialization: 0.25
+relation_variant: v2_ast_sequence_semantic
+alpha: 0.25
+tau: 0.8
+lambda_rank: 0.05
+margin: 0.2
+optimizer: AdamW
+learning_rate: 0.001
+epochs: 15
+early_stopping_patience: 4
+classification_batch_size: 8
+pair_batch_size: 8
+seeds:
+- 101
+- 202
+- 303
+manifest: .\experiment_outputs\real500_family_hgt_v1\family_manifests_v3_typed\deepseek-chat.csv
+manifest_sha256: 5f9131a1cde655f22cc6d5fc3efa9ec34d59d34988c1b2d3bad1ddd310fd23d2
+pair_manifest: .\data\bugfix_pair_manifest.csv
+pair_manifest_sha256: f04032c51327e414f5ad65036eed04c369b7f6d9b923201a31eb103007febd07
+safe_pairs:
+  train:
+  - bears-bears_140
+  - bears-bears_141
+  - bears-bears_145
+  - bears-bears_146
+  - bears-bears_148
+  - bears-bears_150
+  - bears-bears_151
+  - bears-bears_153
+  - bears-bears_154
+  - bears-bears_158
+  - bears-bears_159
+  - bears-bears_163
+  - bears-bears_164
+  - bears-bears_184
+  - bears-bears_185
+  - bears-bears_186
+  - bears-bears_187
+  - bears-bears_188
+  - bears-bears_189
+  - bears-bears_190
+  - bears-bears_191
+  - bears-bears_192
+  - bears-bears_196
+  - bears-bears_197
+  - bears-bears_2
+  - bears-bears_203
+  - bears-bears_206
+  - bears-bears_207
+  - bears-bears_209
+  - bears-bears_214
+  - bears-bears_223
+  - bears-bears_225
+  - bears-bears_226
+  - bears-bears_227
+  - bears-bears_229
+  - bears-bears_240
+  - bears-bears_242
+  - bears-bears_243
+  - bears-bears_28
+  - bears-bears_3
+  - bears-bears_4
+  - bears-bears_84
+  - bears-bears_86
+  - bears-bears_88
+  - bears-bears_99
+  - bugsinpy-httpie_1
+  - bugsinpy-httpie_2
+  - bugsinpy-httpie_5
+  - bugsinpy-keras_15
+  - bugsinpy-pysnooper_1
+  - bugsinpy-pysnooper_2
+  - bugsinpy-pysnooper_3
+  - bugsinpy-scrapy_1
+  - bugsinpy-scrapy_11
+  - bugsinpy-scrapy_14
+  - bugsinpy-spacy_1
+  - bugsinpy-thefuck_1
+  - bugsinpy-thefuck_10
+  - bugsinpy-thefuck_11
+  - bugsinpy-thefuck_13
+  - bugsinpy-thefuck_14
+  - bugsinpy-thefuck_15
+  - bugsjar-camel
+  - bugsjar-commons_math
+  - bugsjar-jackrabbit_oak
+  - defects4j-cli_1
+  - defects4j-cli_10
+  - defects4j-cli_16
+  - defects4j-cli_17
+  - defects4j-cli_2
+  - defects4j-cli_20
+  - defects4j-cli_22
+  - defects4j-cli_8
+  - defects4j-cli_9
+  - defects4j-closure_2
+  - defects4j-codec_4
+  - defects4j-jacksoncore_2
+  - defects4j-jacksoncore_3
+  - defects4j-jacksonxml_2
+  - defects4j-jsoup_2
+  - defects4j-jsoup_3
+  - defects4j-lang_1
+  - defects4j-lang_3
+  - defects4j-lang_5
+  - defects4j-mockito_4
+  - swe_bench_verified-astropy_astropy_12907
+  - swe_bench_verified-astropy_astropy_13236
+  - swe_bench_verified-astropy_astropy_14182
+  - swe_bench_verified-astropy_astropy_14309
+  - swe_bench_verified-astropy_astropy_14598
+  - swe_bench_verified-astropy_astropy_7166
+  - swe_bench_verified-astropy_astropy_7336
+  - swe_bench_verified-astropy_astropy_7606
+  - swe_bench_verified-astropy_astropy_7671
+  - swe_bench_verified-astropy_astropy_8707
+  - swe_bench_verified-astropy_astropy_8872
+  - swe_bench_verified-django_django_10914
+  - swe_bench_verified-django_django_10973
+  - swe_bench_verified-django_django_10999
+  - swe_bench_verified-django_django_11066
+  - swe_bench_verified-django_django_11138
+  - swe_bench_verified-django_django_11141
+  - swe_bench_verified-django_django_11163
+  - swe_bench_verified-django_django_11206
+  - swe_bench_verified-django_django_11239
+  - swe_bench_verified-django_django_11276
+  - swe_bench_verified-django_django_11292
+  - swe_bench_verified-django_django_11333
+  - swe_bench_verified-django_django_11400
+  - swe_bench_verified-django_django_11433
+  - swe_bench_verified-django_django_11451
+  - swe_bench_verified-django_django_11477
+  - swe_bench_verified-django_django_11490
+  - swe_bench_verified-django_django_11551
+  - swe_bench_verified-django_django_11555
+  - swe_bench_verified-django_django_11603
+  - swe_bench_verified-django_django_11728
+  - swe_bench_verified-django_django_11734
+  - swe_bench_verified-django_django_11749
+  - swe_bench_verified-django_django_11790
+  - swe_bench_verified-django_django_11820
+  - swe_bench_verified-django_django_11848
+  - swe_bench_verified-django_django_12143
+  - swe_bench_verified-django_django_12155
+  - swe_bench_verified-django_django_12193
+  - swe_bench_verified-django_django_12262
+  - swe_bench_verified-django_django_12276
+  - swe_bench_verified-django_django_12308
+  - swe_bench_verified-django_django_12325
+  - swe_bench_verified-django_django_12406
+  - swe_bench_verified-django_django_12419
+  - swe_bench_verified-django_django_12663
+  - swe_bench_verified-matplotlib_matplotlib_14623
+  - swe_bench_verified-matplotlib_matplotlib_20488
+  - swe_bench_verified-mwaskom_seaborn_3069
+  - swe_bench_verified-pylint_dev_pylint_4661
+  - swe_bench_verified-pylint_dev_pylint_6386
+  - swe_bench_verified-pylint_dev_pylint_6528
+  - swe_bench_verified-pylint_dev_pylint_6903
+  validation:
+  - bears-bears_167
+  - bears-bears_168
+  - bears-bears_170
+  - bears-bears_171
+  - bears-bears_172
+  - bears-bears_175
+  - bears-bears_204
+  - bears-bears_205
+  - bears-bears_212
+  - bears-bears_234
+  - bears-bears_235
+  - bears-bears_238
+  - bugsinpy-ansible_1
+  - bugsinpy-ansible_11
+  - bugsinpy-ansible_12
+  - bugsinpy-ansible_13
+  - bugsinpy-ansible_14
+  - bugsinpy-ansible_18
+  - bugsinpy-ansible_6
+  - bugsinpy-ansible_8
+  - bugsinpy-fastapi_14
+  - bugsinpy-fastapi_16
+  - defects4j-collections_2
+  - defects4j-collections_3
+  - defects4j-csv_1
+  - defects4j-csv_2
+  - defects4j-csv_3
+  - defects4j-csv_4
+  - defects4j-jacksondatabind_1
+  - defects4j-jacksondatabind_2
+  - defects4j-jacksondatabind_4
+  - swe_bench_verified-scikit_learn_scikit_learn_10297
+  - swe_bench_verified-scikit_learn_scikit_learn_12585
+  - swe_bench_verified-scikit_learn_scikit_learn_12973
+  - swe_bench_verified-scikit_learn_scikit_learn_13124
+  test:
+  - bears-bears_169
+  - bears-bears_182
+  - bears-bears_193
+  - bears-bears_198
+  - bears-bears_210
+  - bears-bears_232
+  - bears-bears_246
+  - bugsinpy-black_1
+  - bugsinpy-black_11
+  - bugsinpy-black_12
+  - bugsinpy-black_14
+  - bugsinpy-black_16
+  - bugsinpy-black_17
+  - bugsinpy-black_18
+  - bugsinpy-black_19
+  - bugsinpy-black_2
+  - bugsinpy-black_21
+  - bugsinpy-black_23
+  - bugsinpy-black_4
+  - bugsinpy-black_5
+  - bugsinpy-black_6
+  - bugsinpy-black_7
+  - bugsinpy-black_8
+  - bugsinpy-cookiecutter_1
+  - bugsinpy-cookiecutter_2
+  - bugsinpy-cookiecutter_3
+  - bugsinpy-cookiecutter_4
+  - defects4j-chart_1
+  - defects4j-chart_11
+  - defects4j-chart_16
+  - defects4j-chart_17
+  - defects4j-chart_5
+  - defects4j-chart_9
+  - defects4j-compress_1
+  - defects4j-compress_2
+  - defects4j-compress_3
+  - defects4j-compress_4
+  - defects4j-gson_2
+  - defects4j-gson_3
+  - defects4j-math_1
+  - defects4j-math_3
+  - defects4j-math_4
+  - swe_bench_verified-psf_requests_1142
+  - swe_bench_verified-psf_requests_1766
+  - swe_bench_verified-psf_requests_2931
+  - swe_bench_verified-psf_requests_5414
+  - swe_bench_verified-pytest_dev_pytest_10051
+  - swe_bench_verified-pytest_dev_pytest_10081
+  - swe_bench_verified-pytest_dev_pytest_10356
+  - swe_bench_verified-pytest_dev_pytest_5262
+  - swe_bench_verified-pytest_dev_pytest_5631
+  - swe_bench_verified-pytest_dev_pytest_5787
+  - swe_bench_verified-pytest_dev_pytest_5809
+  - swe_bench_verified-sphinx_doc_sphinx_10435
+  - swe_bench_verified-sympy_sympy_13372
+excluded_unsafe_pair_ids:
+- bears-bears_143
+- bears-bears_221
+- bugsinpy-scrapy_15
+- bugsinpy-tornado_12
+- bugsinpy-tornado_15
+- bugsinpy-tqdm_1
+- bugsjar-accumulo
+- bugsjar-flink
+- defects4j-cli_13
+- defects4j-cli_21
+- defects4j-cli_3
+- defects4j-cli_5
+- defects4j-collections_4
+- defects4j-jacksonxml_1
+- swe_bench_verified-django_django_10880
+- swe_bench_verified-django_django_11099
+- swe_bench_verified-django_django_11119
+- swe_bench_verified-django_django_11211
+- swe_bench_verified-django_django_11880
+- swe_bench_verified-mwaskom_seaborn_3187
+- swe_bench_verified-scikit_learn_scikit_learn_10844
+- swe_bench_verified-sphinx_doc_sphinx_10673
+validation_macro_f1_baseline_lambda0: 0.607411307141688
+validation_selection: macro constraint, then PRA, then smaller lambda within .02 PRA
+test_results_used_for_selection: false
+llm_calls: 0

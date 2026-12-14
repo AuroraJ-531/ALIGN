@@ -1,0 +1,37 @@
+seed: 42
+benchmark:
+  type: synthetic_executable
+  replicas: 8
+  split:
+    primary: random
+    generalization: family_disjoint
+real_data:
+  catalog: https://defect-datasets.github.io/
+  preferred:
+    - SWE-bench Verified
+    - Defects4J
+    - BugsInPy
+  auxiliary_local_reports: data/raw
+  minimum_artifacts:
+    - natural_language_requirement
+    - buggy_code
+    - fixed_code_or_patch
+    - executable_tests
+  leakage_policy:
+    hide_during_inference:
+      - fixed_code
+      - gold_patch
+      - post_fix_tests
+experiments:
+  seeds: [13, 42, 77]
+  enabled: [E1, E2, E3, E4, E5, E6, E7, E8]
+methods:
+  baselines: [code_only, requirement_only, flat_concat]
+  reqalign: [static, behavior, full, random_alignment]
+evaluation:
+  abstention_threshold: 0.22
+  bug_threshold: 0.58
+  calibration_bins: 10
+outputs:
+  directory: results/reqalign
+  dpi: 220

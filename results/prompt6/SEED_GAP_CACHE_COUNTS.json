@@ -1,0 +1,21 @@
+{
+  "scope": "shared_graph_and_q0_protocol",
+  "counts": {
+    "Dev-323": {
+      "semantic_cache_hit": 5362,
+      "retrieval_QWEN_CACHE": 4831,
+      "not_selected_fallback": 18905,
+      "retrieval_BM25": 17893,
+      "retrieval_HYBRID_CACHE": 1685,
+      "selected_cache_miss": 142
+    },
+    "Common-262": {
+      "semantic_cache_hit": 4471,
+      "retrieval_QWEN_CACHE": 3340,
+      "not_selected_fallback": 15405,
+      "retrieval_BM25": 15423,
+      "retrieval_HYBRID_CACHE": 1194,
+      "selected_cache_miss": 81
+    }
+  }
+}

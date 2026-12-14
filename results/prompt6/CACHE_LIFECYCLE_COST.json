@@ -1,0 +1,65 @@
+{
+  "documented_requests": 51945,
+  "documented_edge_attempts": 77334,
+  "documented_successful_keys": 71852,
+  "files": [
+    {
+      "path": "experiments/reqalign_edgemil_constraint_full/p2_semantic.sqlite3",
+      "bytes": 39436288,
+      "mb": 39.436288,
+      "semantic_keys": 66625
+    },
+    {
+      "path": "experiments/reqalign_edgemil_constraint_full/formal/p2_frozen.sqlite3",
+      "bytes": 47304704,
+      "mb": 47.304704,
+      "semantic_keys": 79664
+    },
+    {
+      "path": "experiments/reqalign_edgemil_constraint_full/formal/fair_recovery_20261113_090226/fit.sqlite3",
+      "bytes": 39436288,
+      "mb": 39.436288,
+      "semantic_keys": 66625
+    },
+    {
+      "path": "experiments/reqalign_edgemil_constraint_full/formal/fair_recovery_20261113_090226/historical_mutated.sqlite3",
+      "bytes": 47304704,
+      "mb": 47.304704,
+      "semantic_keys": 79664
+    },
+    {
+      "path": "experiments/reqalign_edgemil_constraint_full/formal/topk_start.sqlite3",
+      "bytes": 1318912,
+      "mb": 1.318912,
+      "semantic_keys": 2253
+    }
+  ],
+  "n_files": 5,
+  "snapshot_total_mb": 174.800896,
+  "snapshot_allocated_disk_mb": 174.804992,
+  "totals_include_overlapping_snapshots": true,
+  "full_wallclock_status": "not_logged",
+  "logged_stage_windows": {
+    "fit": {
+      "requests": 36286,
+      "seconds": 39477.3,
+      "requests_per_s": 0.9191611381730767,
+      "source": "experiments/reqalign_edgemil_constraint_full/formal/p2_top3_fit_summary.json"
+    },
+    "eval": {
+      "requests": 10466,
+      "seconds": 11937.8,
+      "requests_per_s": 0.8767109517666573,
+      "source": "experiments/reqalign_edgemil_constraint_full/formal/p2_top3_eval_summary.json"
+    }
+  },
+  "measured_window_edges": 69599,
+  "measured_window_seconds": 55283.1,
+  "measured_window_edges_per_s": 1.2589561728629546,
+  "estimated_status": "estimated",
+  "seconds_using_logged_first_batch_request_latency": 153693.71166666667,
+  "estimate_note": "Uses the archived first batch mean seconds per Qwen3-8B request. Mixed intervals, batching, retries and cache snapshots prevent an exact total.",
+  "first_batch_requests": 9,
+  "first_batch_seconds": 26.629,
+  "reference": "experiments/reqalign_edgemil_constraint_full/P2_INFERENCE_PERFORMANCE.md"
+}

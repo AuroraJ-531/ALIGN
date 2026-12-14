@@ -1,0 +1,2 @@
+n_timed,mean_s,median_s,p95_s,throughput_cand_per_s,candidate_edges_per_s,peak_gpu_mib,device,llm_calls,teacher_cache_lookups,historical_graph_cache_lookups,dev323_macro_f1,common262_macro_f1
+262,0.3610178769923665,0.1581525084999953,1.1219965935500564,2.769945932680626,205.44118077805314,650.8134765625,NVIDIA GeForce RTX 4090,0,0,0,0.45335988053758086,0.48627450980392156

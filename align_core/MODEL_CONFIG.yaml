@@ -1,0 +1,24 @@
+backbone:
+  model_id: Salesforce/codet5p-220m
+  revision: 2b92f36e2782341a50551759fdba0dd15e821f99
+  local_files_only: true
+lora:
+  enabled: true
+  rank: 8
+  alpha: 16
+  dropout: 0.05
+  target_modules: [q, v]
+hidden_dim: 256
+heads: 4
+layers: 2
+dropout: 0.1
+atom_tokens: 128
+code_tokens: 192
+top_k: 5
+atom_temperature: 1.0
+program_temperature: 0.5
+evidence_weight: 1.0
+arm: full
+rewire_seed: 20261020
+edge_pool: logmeanexp
+llm_k: 3

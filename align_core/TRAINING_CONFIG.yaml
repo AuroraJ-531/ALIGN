@@ -1,0 +1,13 @@
+seeds: [20261020, 20261021, 20261022]
+epochs: 3
+batch_families: 1
+encoder_lr: 0.00005
+head_lr: 0.0002
+weight_decay: 0.01
+clip: 1.0
+lambda_atomic: 0.2
+lambda_consistency: 0.05
+lambda_pair: 0.5
+teacher_eta: 0.2
+threshold: 0.5
+selection_metric: MCC

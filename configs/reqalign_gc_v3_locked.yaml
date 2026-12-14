@@ -1,0 +1,58 @@
+name: ReqAlign-GC-V3-Final
+locked_from_split: validation
+candidate: v3_rgcn_lite_h32_g0.25_b4
+family: rgcn_lite
+architecture: one-layer relation-aware GNN with type-wise scalar conservative message
+  gate
+hidden_dimension: 32
+message_gate_initialization: 0.25
+rgcn_bases: 4
+graph_depth: 1
+hgt_heads: 0
+relation_variant: v2_ast_sequence_semantic
+relation_set:
+- parser-backed AST parent/reverse
+- parser-scope statement sequence/reverse
+- filtered LLM-candidate requirement-statement semantic/reverse
+alpha: 0.25
+tau: 0.8
+pooling: mean pooling by requirement, statement, and evidence node groups
+compatibility: MLP_small([h_R,h_S,abs(h_R-h_S),h_R*h_S])
+classifier_input: Concat(h_R,h_S,h_E,z_RC) from GNN-updated node representations only
+no_graph_prediction_branch: false
+optimizer: AdamW
+learning_rate: 0.001
+weight_decay: 0.0001
+epochs: 15
+early_stopping_patience: 4
+batch_size: 8
+tuning_seeds:
+- 13
+- 42
+- 77
+test_seeds:
+- 101
+- 202
+- 303
+validation_macro_f1_mean: 0.6005843213833565
+validation_macro_f1_std: 0.003992905736037784
+validation_req_variance_retention: 217.2561460639231
+validation_stmt_variance_retention: 120.12172409964471
+validation_gate:
+  status: GO
+  condition_a: true
+  condition_b1: true
+  condition_b2: true
+  mean_variance_retention: 168.6889350817839
+  full_v2_validation_macro_f1: 0.5992020991918903
+  full_v2_variance_retention_reference: 0.083
+graph_parameters: 5501
+total_parameters: 26979
+manifest: .\experiment_outputs\real500_family_hgt_v1\family_manifests_v3_typed\deepseek-chat.csv
+manifest_sha256: 5f9131a1cde655f22cc6d5fc3efa9ec34d59d34988c1b2d3bad1ddd310fd23d2
+full_v2_lock: .\configs\reqalign_full_v2_locked.yaml
+full_v2_lock_sha256: f3c2b2eada3faa2fbf50af0498af5250b2bce93902f8abed6ace25cb56ac8fa0
+validation_scorecard: .\results\v3\validation_scorecard.csv
+validation_scorecard_sha256: 25814377b1371e5eb9a58b510035c336d1260293c71d32f799e64349508b4106
+test_results_used_for_selection: false
+llm_calls: 0
